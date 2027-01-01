@@ -23,8 +23,8 @@
         "prediction": {
           "pick": "패",
           "score": "105-115",
-          "reason": "디트로이트는 최근 경기력이 좋지 않으며, 올랜도는 상승세입니다.",
-          "confidence": 65
+          "reason": "디트로이트는 최근 경기력이 좋지 않고, 올랜도는 상승세입니다.",
+          "confidence": 70
         },
         "status": "scheduled"
       },
@@ -39,9 +39,9 @@
         "gameType": "basketball",
         "prediction": {
           "pick": "승",
-          "score": "118-110",
-          "reason": "홈 이점을 가진 토론토가 최근 클리퍼스의 원정 부담을 이겨낼 것입니다.",
-          "confidence": 60
+          "score": "110-102",
+          "reason": "홈팀 토론토는 최근 기복이 있지만, 클리퍼스는 원정 약점이 있습니다.",
+          "confidence": 65
         },
         "status": "scheduled"
       },
@@ -56,9 +56,9 @@
         "gameType": "basketball",
         "prediction": {
           "pick": "패",
-          "score": "102-112",
-          "reason": "휴스턴은 최근 연패 중이며, 댈러스의 공격력을 막기 어려울 것입니다.",
-          "confidence": 70
+          "score": "108-118",
+          "reason": "휴스턴은 주축 선수들의 부상 이탈이 심각하며, 댈러스의 공격력이 우세합니다.",
+          "confidence": 75
         },
         "status": "scheduled"
       },
@@ -73,9 +73,9 @@
         "gameType": "basketball",
         "prediction": {
           "pick": "승",
-          "score": "88-82",
-          "reason": "홈 팀 고양 소노가 최근 상승세를 타고 있으며, 부산 KCC 상대로 승리할 가능성이 높습니다.",
-          "confidence": 75
+          "score": "88-80",
+          "reason": "고양 소노는 홈 이점을 가지고 있으며, 부산 KCC는 원정 경기력이 다소 떨어집니다.",
+          "confidence": 60
         },
         "status": "scheduled"
       },
@@ -90,9 +90,9 @@
         "gameType": "basketball",
         "prediction": {
           "pick": "패",
-          "score": "90-95",
-          "reason": "한국가스는 최근 원정 경기에서 약한 모습을 보이며, KT의 홈 경기력을 감당하기 어려울 것입니다.",
-          "confidence": 68
+          "score": "85-95",
+          "reason": "한국가스는 최근 연패 중이며, KT는 안정적인 경기력을 보여주고 있습니다.",
+          "confidence": 70
         },
         "status": "scheduled"
       },
@@ -108,8 +108,8 @@
         "prediction": {
           "pick": "승",
           "score": "112-108",
-          "reason": "샬럿은 홈에서 강한 면모를 보이며, 클리블랜드의 최근 원정 부진을 틈타 승리할 것입니다.",
-          "confidence": 63
+          "reason": "샬럿은 홈에서 강한 면모를 보이며, 클리블랜드는 최근 원정 경기력이 좋지 않습니다.",
+          "confidence": 68
         },
         "status": "scheduled"
       },
@@ -124,9 +124,9 @@
         "gameType": "basketball",
         "prediction": {
           "pick": "승",
-          "score": "115-109",
-          "reason": "덴버는 홈에서 강력한 모습을 보이며, 뉴욕의 외곽 공격을 효과적으로 막아낼 것입니다.",
-          "confidence": 72
+          "score": "120-110",
+          "reason": "덴버는 홈에서 강력하며, 뉴욕은 백투백 일정으로 체력적인 부담이 있습니다.",
+          "confidence": 78
         },
         "status": "scheduled"
       },
@@ -141,9 +141,9 @@
         "gameType": "basketball",
         "prediction": {
           "pick": "패",
-          "score": "108-118",
-          "reason": "인디애나는 최근 주전 선수들의 부상 이탈로 전력이 약화되었으며, 미네소타의 상승세를 막기 어렵습니다.",
-          "confidence": 67
+          "score": "105-118",
+          "reason": "인디애나는 최근 부상자가 많고, 미네소타는 탄탄한 전력을 자랑합니다.",
+          "confidence": 72
         },
         "status": "scheduled"
       },
@@ -158,9 +158,9 @@
         "gameType": "basketball",
         "prediction": {
           "pick": "패",
-          "score": "110-116",
-          "reason": "애틀랜타는 최근 수비 불안을 겪고 있으며, 댈러스의 공격에 고전할 것으로 예상됩니다.",
-          "confidence": 58
+          "score": "110-125",
+          "reason": "애틀랜타는 최근 수비 불안이 심각하고, 댈러스의 외곽 공격력이 위협적입니다.",
+          "confidence": 65
         },
         "status": "scheduled"
       },
@@ -175,9 +175,9 @@
         "gameType": "basketball",
         "prediction": {
           "pick": "승",
-          "score": "120-115",
-          "reason": "골든스테이트는 홈 경기에서 강하며, 브루클린의 최근 기복을 이겨낼 것입니다.",
-          "confidence": 69
+          "score": "125-115",
+          "reason": "골든스테이트는 홈에서 강하고, 브루클린은 최근 연패로 분위기가 좋지 않습니다.",
+          "confidence": 77
         },
         "status": "scheduled"
       },
@@ -192,9 +192,9 @@
         "gameType": "basketball",
         "prediction": {
           "pick": "패",
-          "score": "105-112",
-          "reason": "포틀랜드는 주축 선수들의 이탈로 전력이 약하며, 보스턴의 강력한 조직력에 패배할 것입니다.",
-          "confidence": 71
+          "score": "108-115",
+          "reason": "포틀랜드는 주축 선수들의 부진이 계속되고, 보스턴의 조직력이 뛰어납니다.",
+          "confidence": 73
         },
         "status": "scheduled"
       },
@@ -208,10 +208,10 @@
         "venue": "원주DB프로미아레나",
         "gameType": "basketball",
         "prediction": {
-          "pick": "패",
-          "score": "80-85",
-          "reason": "원주 DB가 홈 강세를 보이지만, 고양 소노의 최근 상승세와 조직력을 고려할 때 박빙의 승부가 예상됩니다.",
-          "confidence": 55
+          "pick": "승",
+          "score": "90-85",
+          "reason": "원주 DB는 홈에서 강점을 보이며, 고양 소노는 최근 원정 경기력이 기복이 있습니다.",
+          "confidence": 62
         },
         "status": "scheduled"
       },
@@ -225,10 +225,10 @@
         "venue": "대구실내체육관",
         "gameType": "basketball",
         "prediction": {
-          "pick": "승",
-          "score": "92-88",
-          "reason": "한국가스가 홈에서 강점을 보이며, 서울 SK의 최근 원정 경기력 기복을 상대로 승리할 것입니다.",
-          "confidence": 62
+          "pick": "패",
+          "score": "82-90",
+          "reason": "한국가스는 최근 부진하며, 서울 SK는 안정적인 수비력을 바탕으로 승리를 노립니다.",
+          "confidence": 68
         },
         "status": "scheduled"
       },
@@ -243,8 +243,8 @@
         "gameType": "basketball",
         "prediction": {
           "pick": "승",
-          "score": "85-80",
-          "reason": "울산 모비스가 홈에서 안정적인 경기력을 유지하고 있으며, 창원 LG의 공격을 잘 막아낼 것입니다.",
+          "score": "92-88",
+          "reason": "울산 모비스는 홈에서 강하고, 창원 LG는 최근 경기력이 다소 하락했습니다.",
           "confidence": 70
         },
         "status": "scheduled"
