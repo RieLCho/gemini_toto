@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "soccer": {
     "round": "축구토토 승무패",
     "gmId": "G011",
@@ -7,24 +7,24 @@
     "matches": []
   },
   "basketball": {
-    "round": "농구토토 승5패 1회차 [01월02일 토요일 마감]",
+    "round": "농구토토 승5패 3회차 [01월09일 토요일 마감]",
     "gmId": "G027",
-    "gmTs": "270001",
+    "gmTs": "270003",
     "matches": [
       {
         "id": "1",
         "matchNumber": 1,
-        "league": "리틀시저스아레나",
-        "homeTeam": "디트피스",
-        "awayTeam": "올랜매직",
-        "datetime": "27.01.02 (토) 09:30",
-        "venue": "리틀시저스아레나",
+        "league": "엑스피니티모바일아레나",
+        "homeTeam": "필라76s",
+        "awayTeam": "마이히트",
+        "datetime": "27.01.09 (토) 09:00",
+        "venue": "엑스피니티모바일아레나",
         "gameType": "basketball",
         "prediction": {
-          "pick": "패",
-          "score": "105-115",
-          "reason": "디트로이트는 최근 경기력이 좋지 않고, 올랜도는 상승세입니다.",
-          "confidence": 70
+          "pick": "승",
+          "score": "112-105",
+          "reason": "필라델피아의 최근 홈 경기력 상승세와 히트의 원정 약세 고려",
+          "confidence": 75
         },
         "status": "scheduled"
       },
@@ -33,134 +33,134 @@
         "matchNumber": 2,
         "league": "스코샤뱅크아레나",
         "homeTeam": "토론랩터",
-        "awayTeam": "LA클리퍼",
-        "datetime": "27.01.02 (토) 09:30",
+        "awayTeam": "유타재즈",
+        "datetime": "27.01.09 (토) 09:30",
         "venue": "스코샤뱅크아레나",
         "gameType": "basketball",
         "prediction": {
-          "pick": "승",
-          "score": "110-102",
-          "reason": "홈팀 토론토는 최근 기복이 있지만, 클리퍼스는 원정 약점이 있습니다.",
-          "confidence": 65
+          "pick": "패",
+          "score": "108-115",
+          "reason": "솔트레이크시티의 최근 득점력과 토론토의 수비 불안정",
+          "confidence": 70
         },
         "status": "scheduled"
       },
       {
         "id": "3",
         "matchNumber": 3,
-        "league": "도요타센터",
-        "homeTeam": "휴스로케",
-        "awayTeam": "댈러매버",
-        "datetime": "27.01.02 (토) 10:30",
-        "venue": "도요타센터",
+        "league": "스무디킹센터",
+        "homeTeam": "뉴올펠리",
+        "awayTeam": "올랜매직",
+        "datetime": "27.01.09 (토) 10:00",
+        "venue": "스무디킹센터",
         "gameType": "basketball",
         "prediction": {
-          "pick": "패",
-          "score": "108-118",
-          "reason": "휴스턴은 주축 선수들의 부상 이탈이 심각하며, 댈러스의 공격력이 우세합니다.",
-          "confidence": 75
+          "pick": "승",
+          "score": "110-103",
+          "reason": "뉴올리언스의 홈 이점을 활용한 공격력 우세 예상",
+          "confidence": 78
         },
         "status": "scheduled"
       },
       {
         "id": "4",
         "matchNumber": 4,
-        "league": "고양소노아레나",
-        "homeTeam": "고양소노",
-        "awayTeam": "부산KCC",
-        "datetime": "27.01.02 (토) 14:00",
-        "venue": "고양소노아레나",
+        "league": "아메리칸에어라인스센터",
+        "homeTeam": "댈러매버",
+        "awayTeam": "피닉선즈",
+        "datetime": "27.01.09 (토) 11:30",
+        "venue": "아메리칸에어라인스센터",
         "gameType": "basketball",
         "prediction": {
-          "pick": "승",
-          "score": "88-80",
-          "reason": "고양 소노는 홈 이점을 가지고 있으며, 부산 KCC는 원정 경기력이 다소 떨어집니다.",
-          "confidence": 60
+          "pick": "패",
+          "score": "105-118",
+          "reason": "피닉스의 강력한 공격력과 댈러스의 수비 약점",
+          "confidence": 80
         },
         "status": "scheduled"
       },
       {
         "id": "5",
         "matchNumber": 5,
-        "league": "대구실내체육관",
-        "homeTeam": "한국가스",
-        "awayTeam": "KT소닉붐",
-        "datetime": "27.01.02 (토) 14:00",
-        "venue": "대구실내체육관",
+        "league": "크립토닷컴아레나",
+        "homeTeam": "LA레이커",
+        "awayTeam": "디트피스",
+        "datetime": "27.01.09 (토) 12:00",
+        "venue": "크립토닷컴아레나",
         "gameType": "basketball",
         "prediction": {
-          "pick": "패",
-          "score": "85-95",
-          "reason": "한국가스는 최근 연패 중이며, KT는 안정적인 경기력을 보여주고 있습니다.",
-          "confidence": 70
+          "pick": "승",
+          "score": "115-108",
+          "reason": "LA 레이커스의 홈 경기력과 듀란트의 부재로 인한 브루클린의 공격력 저하",
+          "confidence": 72
         },
         "status": "scheduled"
       },
       {
         "id": "6",
         "matchNumber": 6,
-        "league": "스펙트럼센터",
-        "homeTeam": "샬럿호네",
-        "awayTeam": "클리캐벌",
-        "datetime": "27.01.03 (일) 03:00",
-        "venue": "스펙트럼센터",
+        "league": "수원KT소닉붐아레나",
+        "homeTeam": "KT소닉붐",
+        "awayTeam": "서울SK",
+        "datetime": "27.01.09 (토) 14:00",
+        "venue": "수원KT소닉붐아레나",
         "gameType": "basketball",
         "prediction": {
-          "pick": "승",
-          "score": "112-108",
-          "reason": "샬럿은 홈에서 강한 면모를 보이며, 클리블랜드는 최근 원정 경기력이 좋지 않습니다.",
-          "confidence": 68
+          "pick": "패",
+          "score": "85-92",
+          "reason": "서울 SK의 최근 상승세와 KT의 홈 경기력 불안",
+          "confidence": 75
         },
         "status": "scheduled"
       },
       {
         "id": "7",
         "matchNumber": 7,
-        "league": "볼아레나",
-        "homeTeam": "덴버너게",
-        "awayTeam": "뉴욕닉스",
-        "datetime": "27.01.03 (일) 07:00",
-        "venue": "볼아레나",
+        "league": "대구실내체육관",
+        "homeTeam": "한국가스",
+        "awayTeam": "고양소노",
+        "datetime": "27.01.09 (토) 14:00",
+        "venue": "대구실내체육관",
         "gameType": "basketball",
         "prediction": {
           "pick": "승",
-          "score": "120-110",
-          "reason": "덴버는 홈에서 강력하며, 뉴욕은 백투백 일정으로 체력적인 부담이 있습니다.",
-          "confidence": 78
+          "score": "90-88",
+          "reason": "한국가스의 최근 득점력과 고양 소노의 수비 불안",
+          "confidence": 68
         },
         "status": "scheduled"
       },
       {
         "id": "8",
         "matchNumber": 8,
-        "league": "게인브릿지필드하우스",
-        "homeTeam": "인디페이",
-        "awayTeam": "미네울브",
-        "datetime": "27.01.03 (일) 09:00",
-        "venue": "게인브릿지필드하우스",
+        "league": "잠실학생체육관",
+        "homeTeam": "서울삼성",
+        "awayTeam": "울산모비",
+        "datetime": "27.01.09 (토) 16:30",
+        "venue": "잠실학생체육관",
         "gameType": "basketball",
         "prediction": {
           "pick": "패",
-          "score": "105-118",
-          "reason": "인디애나는 최근 부상자가 많고, 미네소타는 탄탄한 전력을 자랑합니다.",
-          "confidence": 72
+          "score": "82-95",
+          "reason": "울산 모비스의 압도적인 전력과 삼성의 부진",
+          "confidence": 85
         },
         "status": "scheduled"
       },
       {
         "id": "9",
         "matchNumber": 9,
-        "league": "스테이트팜아레나",
-        "homeTeam": "애틀호크",
-        "awayTeam": "댈러매버",
-        "datetime": "27.01.03 (일) 09:30",
-        "venue": "스테이트팜아레나",
+        "league": "로켓아레나",
+        "homeTeam": "클리캐벌",
+        "awayTeam": "덴버너게",
+        "datetime": "27.01.10 (일) 07:00",
+        "venue": "로켓아레나",
         "gameType": "basketball",
         "prediction": {
           "pick": "패",
-          "score": "110-125",
-          "reason": "애틀랜타는 최근 수비 불안이 심각하고, 댈러스의 외곽 공격력이 위협적입니다.",
-          "confidence": 65
+          "score": "100-110",
+          "reason": "덴버의 홈 경기력과 클리블랜드의 공격력 저하",
+          "confidence": 73
         },
         "status": "scheduled"
       },
@@ -169,14 +169,14 @@
         "matchNumber": 10,
         "league": "체이스센터",
         "homeTeam": "골든워리",
-        "awayTeam": "브루네츠",
-        "datetime": "27.01.03 (일) 10:30",
+        "awayTeam": "시카불스",
+        "datetime": "27.01.10 (일) 10:30",
         "venue": "체이스센터",
         "gameType": "basketball",
         "prediction": {
           "pick": "승",
-          "score": "125-115",
-          "reason": "골든스테이트는 홈에서 강하고, 브루클린은 최근 연패로 분위기가 좋지 않습니다.",
+          "score": "115-108",
+          "reason": "골든스테이트의 홈 경기력과 시카고의 수비 불안",
           "confidence": 77
         },
         "status": "scheduled"
@@ -186,66 +186,134 @@
         "matchNumber": 11,
         "league": "모다센터",
         "homeTeam": "포틀트레",
-        "awayTeam": "보스셀틱",
-        "datetime": "27.01.03 (일) 12:00",
+        "awayTeam": "샬럿호네",
+        "datetime": "27.01.10 (일) 12:00",
         "venue": "모다센터",
         "gameType": "basketball",
         "prediction": {
-          "pick": "패",
-          "score": "108-115",
-          "reason": "포틀랜드는 주축 선수들의 부진이 계속되고, 보스턴의 조직력이 뛰어납니다.",
-          "confidence": 73
+          "pick": "승",
+          "score": "110-105",
+          "reason": "포틀랜드의 최근 득점력과 샬럿의 수비 불안",
+          "confidence": 70
         },
         "status": "scheduled"
       },
       {
         "id": "12",
         "matchNumber": 12,
-        "league": "원주DB프로미아레나",
-        "homeTeam": "원주DB",
-        "awayTeam": "고양소노",
-        "datetime": "27.01.03 (일) 14:00",
-        "venue": "원주DB프로미아레나",
+        "league": "안양정관장아레나",
+        "homeTeam": "안양정관",
+        "awayTeam": "원주DB",
+        "datetime": "27.01.10 (일) 14:00",
+        "venue": "안양정관장아레나",
         "gameType": "basketball",
         "prediction": {
           "pick": "승",
-          "score": "90-85",
-          "reason": "원주 DB는 홈에서 강점을 보이며, 고양 소노는 최근 원정 경기력이 기복이 있습니다.",
-          "confidence": 62
+          "score": "88-85",
+          "reason": "안양 정관장의 홈 이점과 원주 DB의 최근 부진",
+          "confidence": 76
         },
         "status": "scheduled"
       },
       {
         "id": "13",
         "matchNumber": 13,
-        "league": "대구실내체육관",
-        "homeTeam": "한국가스",
-        "awayTeam": "서울SK",
-        "datetime": "27.01.03 (일) 14:00",
-        "venue": "대구실내체육관",
+        "league": "잠실학생체육관",
+        "homeTeam": "서울SK",
+        "awayTeam": "창원LG",
+        "datetime": "27.01.10 (일) 14:00",
+        "venue": "잠실학생체육관",
         "gameType": "basketball",
         "prediction": {
           "pick": "패",
-          "score": "82-90",
-          "reason": "한국가스는 최근 부진하며, 서울 SK는 안정적인 수비력을 바탕으로 승리를 노립니다.",
-          "confidence": 68
+          "score": "80-90",
+          "reason": "창원 LG의 탄탄한 수비와 서울 SK의 최근 경기력 피로",
+          "confidence": 72
         },
         "status": "scheduled"
       },
       {
         "id": "14",
         "matchNumber": 14,
-        "league": "울산동천체육관",
-        "homeTeam": "울산모비",
-        "awayTeam": "창원LG",
-        "datetime": "27.01.03 (일) 16:30",
-        "venue": "울산동천체육관",
+        "league": "부산사직실내체육관",
+        "homeTeam": "부산KCC",
+        "awayTeam": "고양소노",
+        "datetime": "27.01.10 (일) 16:30",
+        "venue": "부산사직실내체육관",
         "gameType": "basketball",
         "prediction": {
           "pick": "승",
-          "score": "92-88",
-          "reason": "울산 모비스는 홈에서 강하고, 창원 LG는 최근 경기력이 다소 하락했습니다.",
+          "score": "92-87",
+          "reason": "부산 KCC의 홈 강점과 고양 소노의 원정 약세",
           "confidence": 70
+        },
+        "status": "scheduled"
+      },
+      {
+        "id": "15",
+        "matchNumber": 15,
+        "league": "캐피탈원아레나",
+        "homeTeam": "워싱위저",
+        "awayTeam": "미네울브",
+        "datetime": "27.01.09 (토) 09:00",
+        "venue": "캐피탈원아레나",
+        "gameType": "basketball",
+        "prediction": {
+          "pick": "패",
+          "score": "105-115",
+          "reason": "미네소타의 강력한 수비와 워싱턴의 공격력 부족",
+          "confidence": 78
+        },
+        "status": "scheduled"
+      },
+      {
+        "id": "16",
+        "matchNumber": 16,
+        "league": "프로스트뱅크센터",
+        "homeTeam": "샌안스퍼",
+        "awayTeam": "멤피그리",
+        "datetime": "27.01.09 (토) 10:00",
+        "venue": "프로스트뱅크센터",
+        "gameType": "basketball",
+        "prediction": {
+          "pick": "승",
+          "score": "110-108",
+          "reason": "샌안토니오의 홈 경기력과 멤피스의 최근 부진",
+          "confidence": 65
+        },
+        "status": "scheduled"
+      },
+      {
+        "id": "17",
+        "matchNumber": 17,
+        "league": "바클레이스센터",
+        "homeTeam": "브루네츠",
+        "awayTeam": "휴스로케",
+        "datetime": "27.01.10 (일) 08:00",
+        "venue": "바클레이스센터",
+        "gameType": "basketball",
+        "prediction": {
+          "pick": "패",
+          "score": "100-112",
+          "reason": "휴스턴의 상승세와 브루클린의 수비 불안",
+          "confidence": 70
+        },
+        "status": "scheduled"
+      },
+      {
+        "id": "18",
+        "matchNumber": 18,
+        "league": "게인브릿지필드하우스",
+        "homeTeam": "인디페이",
+        "awayTeam": "밀워벅스",
+        "datetime": "27.01.10 (일) 09:00",
+        "venue": "게인브릿지필드하우스",
+        "gameType": "basketball",
+        "prediction": {
+          "pick": "패",
+          "score": "108-118",
+          "reason": "밀워키의 공격력과 인디애나의 수비 약점",
+          "confidence": 75
         },
         "status": "scheduled"
       }
